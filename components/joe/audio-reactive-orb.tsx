@@ -1,4 +1,4 @@
-"use client"
+onwebkitanimationstart"use client"
 
 import { useEffect, useRef, forwardRef, useImperativeHandle } from "react"
 
