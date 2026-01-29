@@ -1,8 +1,8 @@
-onwebkitanimationstart"use client"
+"use client"
 
 import { useEffect, useRef, forwardRef, useImperativeHandle } from "react"
 
-export type OrbHandle = {
+export type AuraOrbHandle = {
   setAudioLevel: (level: number) => void
   setEmotion: (emotion: "neutral" | "happy" | "curious" | "warm") => void
 }
@@ -66,8 +66,8 @@ const emotionColors: Record<string, [number, number, number]> = {
   warm: [1.0, 0.6, 0.5], // coral
 }
 
-export const AudioReactiveOrb = forwardRef<OrbHandle, Props>(
-  function AudioReactiveOrb({ size = 200 }, ref) {
+export const AuraOrb = forwardRef<AuraOrbHandle, Props>(
+  function AuraOrb({ size = 200 }, ref) {
     const canvasRef = useRef<HTMLCanvasElement>(null)
     const glRef = useRef<WebGLRenderingContext | null>(null)
     const programRef = useRef<WebGLProgram | null>(null)

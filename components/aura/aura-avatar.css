@@ -1,0 +1,172 @@
+/* Aura Avatar - A vibrant, dynamic representation of the AI assistant */
+
+:root {
+  /* State-based colors for the Aura avatar */
+  --aura-idle-color: rgba(100, 150, 255, 0.7);
+  --aura-listening-color: rgba(0, 180, 255, 0.95);
+  --aura-thinking-color: rgba(180, 100, 255, 0.9);
+  --aura-speaking-color: rgba(255, 100, 180, 0.95);
+  
+  /* Emotion-based colors for the Aura avatar */
+  --aura-emotion-happy-color: rgba(255, 200, 50, 1);
+  --aura-emotion-curious-color: rgba(50, 255, 180, 1);
+  --aura-emotion-warm-color: rgba(255, 120, 80, 1);
+}
+
+.aura-container {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.aura-avatar {
+  position: relative;
+  width: 160px;
+  height: 160px;
+  transition: all 500ms ease;
+}
+
+.aura-glow {
+  position: absolute;
+  inset: -50px;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--aura-idle-color) 0%, transparent 65%);
+  opacity: 0.7;
+  transition: all 600ms ease-out;
+  filter: blur(30px);
+}
+
+.aura-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 3px solid var(--aura-idle-color);
+  box-shadow: 0 0 30px currentColor, inset 0 0 20px rgba(255, 255, 255, 0.2);
+  transition: all 400ms ease-out;
+  color: var(--aura-idle-color);
+}
+
+.aura-ring-mid {
+  position: absolute;
+  inset: 25px;
+  border-radius: 50%;
+  border: 2px solid;
+  border-color: inherit;
+  opacity: 0.6;
+  transition: all 400ms ease-out;
+}
+
+.aura-core {
+  position: absolute;
+  inset: 50px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.9) 0%, var(--aura-idle-color) 40%, transparent 100%);
+  box-shadow: inset 0 0 30px currentColor, 0 0 40px currentColor;
+  transition: all 400ms ease-out;
+  color: var(--aura-idle-color);
+}
+
+.aura-waveform {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.aura-waveform span {
+  width: 4px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, currentColor 0%, transparent 100%);
+  opacity: 0;
+  transform: scaleY(0.15);
+  transition: opacity 200ms ease-out, color 400ms ease;
+  color: var(--aura-speaking-color);
+  box-shadow: 0 0 12px currentColor;
+}
+
+.aura-waveform span:nth-child(1) { height: 30px; }
+.aura-waveform span:nth-child(2) { height: 45px; }
+.aura-waveform span:nth-child(3) { height: 30px; }
+
+.aura-particle {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  background: currentColor;
+  border-radius: 50%;
+  box-shadow: 0 0 20px currentColor;
+  top: 50%;
+  left: 50%;
+  transform-origin: 0 0;
+  opacity: 0;
+  transition: opacity 400ms ease, color 400ms ease;
+  color: var(--aura-listening-color);
+}
+
+/* State: Idle */
+.aura-idle .aura-ring { border-color: var(--aura-idle-color); color: var(--aura-idle-color); box-shadow: 0 0 25px var(--aura-idle-color); }
+.aura-idle .aura-ring-mid { border-color: var(--aura-idle-color); opacity: 0.5; }
+.aura-idle .aura-core { color: var(--aura-idle-color); opacity: 0.7; }
+.aura-idle .aura-glow { opacity: 0.5; background: radial-gradient(circle, var(--aura-idle-color) 0%, transparent 65%); }
+
+/* State: Listening */
+.aura-listening .aura-ring { border-color: var(--aura-listening-color); color: var(--aura-listening-color); box-shadow: 0 0 40px var(--aura-listening-color), inset 0 0 20px rgba(255, 255, 255, 0.3); animation: aura-breathe 2s ease-in-out infinite; }
+.aura-listening .aura-ring-mid { border-color: var(--aura-listening-color); opacity: 0.7; animation: aura-breathe 2s ease-in-out infinite 100ms; }
+.aura-listening .aura-core { background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.95) 0%, var(--aura-listening-color) 35%, transparent 100%); color: var(--aura-listening-color); box-shadow: inset 0 0 40px var(--aura-listening-color), 0 0 50px var(--aura-listening-color); }
+.aura-listening .aura-glow { opacity: 0.9; background: radial-gradient(circle, var(--aura-listening-color) 0%, transparent 65%); animation: aura-glow-breathe 2s ease-in-out infinite; }
+.aura-listening .aura-particle { opacity: 1; color: var(--aura-listening-color); animation: aura-orbit 4s linear infinite; }
+
+@keyframes aura-breathe { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.05); } }
+@keyframes aura-glow-breathe { 0%, 100% { transform: scale(1); opacity: 0.8; } 50% { transform: scale(1.15); opacity: 1; } }
+@keyframes aura-orbit { 0% { transform: rotate(0deg) translateX(70px) rotate(0deg); } 100% { transform: rotate(360deg) translateX(70px) rotate(-360deg); } }
+
+/* State: Thinking */
+.aura-thinking .aura-ring { border-color: var(--aura-thinking-color); color: var(--aura-thinking-color); border-top-color: rgba(255, 255, 255, 0.9); box-shadow: 0 0 45px var(--aura-thinking-color); animation: aura-spin 1.5s linear infinite; }
+.aura-thinking .aura-ring-mid { border-color: var(--aura-thinking-color); border-bottom-color: rgba(255, 255, 255, 0.7); opacity: 0.6; animation: aura-spin-reverse 2s linear infinite; }
+.aura-thinking .aura-core { background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.95) 0%, var(--aura-thinking-color) 35%, transparent 100%); color: var(--aura-thinking-color); box-shadow: inset 0 0 35px var(--aura-thinking-color), 0 0 50px var(--aura-thinking-color); animation: aura-think-pulse 1.2s ease-in-out infinite; }
+.aura-thinking .aura-glow { opacity: 0.85; background: radial-gradient(circle, var(--aura-thinking-color) 0%, transparent 65%); }
+
+@keyframes aura-spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+@keyframes aura-spin-reverse { 0% { transform: rotate(0deg); } 100% { transform: rotate(-360deg); } }
+@keyframes aura-think-pulse { 0%, 100% { opacity: 0.7; transform: scale(1); } 50% { opacity: 1; transform: scale(1.03); } }
+
+/* State: Speaking */
+.aura-speaking .aura-ring { border-color: var(--aura-speaking-color); color: var(--aura-speaking-color); box-shadow: 0 0 60px var(--aura-speaking-color), 0 0 100px rgba(255, 100, 180, 0.4); animation: aura-speak-pulse 600ms ease-in-out infinite; }
+.aura-speaking .aura-ring-mid { border-color: var(--aura-speaking-color); opacity: 0.8; animation: aura-speak-pulse 600ms ease-in-out infinite 50ms; }
+.aura-speaking .aura-core { background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 1) 0%, var(--aura-speaking-color) 30%, transparent 100%); color: var(--aura-speaking-color); box-shadow: inset 0 0 50px var(--aura-speaking-color), 0 0 70px var(--aura-speaking-color); }
+.aura-speaking .aura-glow { opacity: 1; background: radial-gradient(circle, var(--aura-speaking-color) 0%, transparent 60%); animation: aura-speak-pulse 600ms ease-in-out infinite; }
+.aura-speaking .aura-waveform span { opacity: 1; color: var(--aura-speaking-color); }
+.aura-speaking .aura-waveform span:nth-child(1) { animation: aura-wave 350ms ease-in-out infinite; }
+.aura-speaking .aura-waveform span:nth-child(2) { animation: aura-wave 350ms ease-in-out infinite 60ms; }
+.aura-speaking .aura-waveform span:nth-child(3) { animation: aura-wave 350ms ease-in-out infinite 120ms; }
+
+@keyframes aura-speak-pulse { 0%, 100% { transform: scale(1); box-shadow: 0 0 50px var(--aura-speaking-color), 0 0 90px rgba(255, 100, 180, 0.3); } 50% { transform: scale(1.04); box-shadow: 0 0 70px var(--aura-speaking-color), 0 0 120px rgba(255, 100, 180, 0.5); } }
+@keyframes aura-wave { 0%, 100% { transform: scaleY(0.2); } 50% { transform: scaleY(1); } }
+
+/* Emotional Modifiers */
+.aura-emotion-happy .aura-glow { background: radial-gradient(circle, var(--aura-emotion-happy-color) 0%, transparent 60%) !important; opacity: 1 !important; }
+.aura-emotion-happy .aura-ring { border-color: var(--aura-emotion-happy-color) !important; color: var(--aura-emotion-happy-color) !important; box-shadow: 0 0 60px var(--aura-emotion-happy-color) !important; }
+.aura-emotion-happy .aura-core { background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 1) 0%, var(--aura-emotion-happy-color) 30%, transparent 100%) !important; color: var(--aura-emotion-happy-color) !important; box-shadow: inset 0 0 45px var(--aura-emotion-happy-color), 0 0 65px var(--aura-emotion-happy-color) !important; }
+.aura-emotion-happy .aura-ring-mid { border-color: var(--aura-emotion-happy-color) !important; }
+
+.aura-emotion-curious .aura-glow { background: radial-gradient(circle, var(--aura-emotion-curious-color) 0%, transparent 60%) !important; opacity: 1 !important; }
+.aura-emotion-curious .aura-ring { border-color: var(--aura-emotion-curious-color) !important; color: var(--aura-emotion-curious-color) !important; box-shadow: 0 0 60px var(--aura-emotion-curious-color) !important; }
+.aura-emotion-curious .aura-core { background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 1) 0%, var(--aura-emotion-curious-color) 30%, transparent 100%) !important; color: var(--aura-emotion-curious-color) !important; box-shadow: inset 0 0 45px var(--aura-emotion-curious-color), 0 0 65px var(--aura-emotion-curious-color) !important; }
+.aura-emotion-curious .aura-ring-mid { border-color: var(--aura-emotion-curious-color) !important; }
+
+.aura-emotion-warm .aura-glow { background: radial-gradient(circle, var(--aura-emotion-warm-color) 0%, transparent 60%) !important; opacity: 1 !important; }
+.aura-emotion-warm .aura-ring { border-color: var(--aura-emotion-warm-color) !important; color: var(--aura-emotion-warm-color) !important; box-shadow: 0 0 60px var(--aura-emotion-warm-color) !important; }
+.aura-emotion-warm .aura-core { background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 1) 0%, var(--aura-emotion-warm-color) 30%, transparent 100%) !important; color: var(--aura-emotion-warm-color) !important; box-shadow: inset 0 0 45px var(--aura-emotion-warm-color), 0 0 65px var(--aura-emotion-warm-color) !important; }
+.aura-emotion-warm .aura-ring-mid { border-color: var(--aura-emotion-warm-color) !important; }
+
+/* Wake Pulse */
+.aura-pulse .aura-ring { animation: aura-wake 300ms ease-out !important; }
+.aura-pulse .aura-glow { animation: aura-wake-glow 300ms ease-out !important; }
+
+@keyframes aura-wake { 0% { transform: scale(1); } 40% { transform: scale(1.15); box-shadow: 0 0 100px currentColor; } 100% { transform: scale(1); } }
+@keyframes aura-wake-glow { 0%, 100% { opacity: 0.6; transform: scale(1); } 50% { opacity: 1; transform: scale(1.4); } }

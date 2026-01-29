@@ -1,29 +1,29 @@
 "use client"
 
 import { useEffect, useRef, useImperativeHandle, forwardRef } from "react"
-import "./joe-avatar.css"
+import "./aura-avatar.css"
 
-export type JoeState = "idle" | "listening" | "thinking" | "speaking"
-export type JoeEmotion = "neutral" | "happy" | "curious" | "warm"
+export type AuraState = "idle" | "listening" | "thinking" | "speaking"
+export type AuraEmotion = "neutral" | "happy" | "curious" | "warm"
 
-export type JoeHandle = {
-  setState: (state: JoeState) => void
-  setEmotion: (emotion: JoeEmotion) => void
+export type AuraHandle = {
+  setState: (state: AuraState) => void
+  setEmotion: (emotion: AuraEmotion) => void
   wakePulse: () => void
 }
 
 type Props = {
   className?: string
-  state?: JoeState
-  emotion?: JoeEmotion
+  state?: AuraState
+  emotion?: AuraEmotion
   size?: "sm" | "md" | "lg"
 }
 
-const stateClassMap: Record<JoeState, string> = {
-  idle: "joe-idle",
-  listening: "joe-listening",
-  thinking: "joe-thinking",
-  speaking: "joe-speaking",
+const stateClassMap: Record<AuraState, string> = {
+  idle: "aura-idle",
+  listening: "aura-listening",
+  thinking: "aura-thinking",
+  speaking: "aura-speaking",
 }
 
 const sizeMap = {
@@ -32,14 +32,14 @@ const sizeMap = {
   lg: "scale-125",
 }
 
-const emotionClassMap: Record<JoeEmotion, string> = {
+const emotionClassMap: Record<AuraEmotion, string> = {
   neutral: "",
-  happy: "joe-emotion-happy",
-  curious: "joe-emotion-curious",
-  warm: "joe-emotion-warm",
+  happy: "aura-emotion-happy",
+  curious: "aura-emotion-curious",
+  warm: "aura-emotion-warm",
 }
 
-export const JoeAvatar = forwardRef<JoeHandle, Props>(function JoeAvatar(
+export const AuraAvatar = forwardRef<AuraHandle, Props>(function AuraAvatar(
   { className, state = "idle", emotion = "neutral", size = "md" },
   ref
 ) {
@@ -53,14 +53,14 @@ export const JoeAvatar = forwardRef<JoeHandle, Props>(function JoeAvatar(
     Object.values(emotionClassMap).forEach((cls) => cls && el.classList.remove(cls))
   }
 
-  function setStateInternal(newState: JoeState) {
+  function setStateInternal(newState: AuraState) {
     const el = avatarRef.current
     if (!el) return
     clearStateClasses(el)
     el.classList.add(stateClassMap[newState])
   }
 
-  function setEmotionInternal(newEmotion: JoeEmotion) {
+  function setEmotionInternal(newEmotion: AuraEmotion) {
     const el = avatarRef.current
     if (!el) return
     clearEmotionClasses(el)
@@ -72,8 +72,8 @@ export const JoeAvatar = forwardRef<JoeHandle, Props>(function JoeAvatar(
   function wakePulseInternal() {
     const el = avatarRef.current
     if (!el) return
-    el.classList.add("joe-pulse")
-    setTimeout(() => el.classList.remove("joe-pulse"), 400)
+    el.classList.add("aura-pulse")
+    setTimeout(() => el.classList.remove("aura-pulse"), 400)
   }
 
   useImperativeHandle(ref, () => ({
@@ -91,25 +91,25 @@ export const JoeAvatar = forwardRef<JoeHandle, Props>(function JoeAvatar(
   }, [emotion])
 
   return (
-    <div className={["joe-container", sizeMap[size], className].filter(Boolean).join(" ")}>
-      <div className="joe-avatar joe-idle" ref={avatarRef}>
+    <div className={["aura-container", sizeMap[size], className].filter(Boolean).join(" ")}>
+      <div className="aura-avatar aura-idle" ref={avatarRef}>
         {/* Outer glow */}
-        <div className="joe-glow" />
+        <div className="aura-glow" />
         
         {/* Orbiting particle (listening) */}
-        <div className="joe-particle" />
+        <div className="aura-particle" />
         
         {/* Main ring */}
-        <div className="joe-ring" />
+        <div className="aura-ring" />
         
         {/* Middle ring */}
-        <div className="joe-ring-mid" />
+        <div className="aura-ring-mid" />
         
         {/* Inner core */}
-        <div className="joe-core" />
+        <div className="aura-core" />
         
         {/* Waveform bars (speaking) */}
-        <div className="joe-waveform">
+        <div className="aura-waveform">
           <span />
           <span />
           <span />
