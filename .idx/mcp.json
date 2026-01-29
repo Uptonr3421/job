@@ -34,7 +34,21 @@
       "firebase_init",
       "firebase_get_security_rules",
       "firebase_read_resources",
-      "firebase_list_apps"
+      "firebase_list_apps",
+      "firebase_validate_security_rules",
+      "auth_set_sms_region_policy",
+      "auth_update_user",
+      "functions_get_logs",
+      "remoteconfig_get_template",
+      "messaging_send_message",
+      "realtimedatabase_get_data",
+      "remoteconfig_update_template",
+      "functions_list_functions",
+      "firestore_query_collection",
+      "firestore_get_documents",
+      "firestore_list_collections",
+      "auth_get_users",
+      "storage_get_object_download_url"
     ],
     "firebase": [
       "auth_get_users",

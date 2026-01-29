@@ -82,10 +82,10 @@ export function ContactCaptureModal({ isOpen, onClose, onSubmit, calendlyUrl = "
               </div>
               <div>
                 <h3 className="text-white font-semibold text-lg">
-                  {step === "info" ? "Job's got you" : "Pick a time"}
+                  {step === "info" ? "Get in Touch" : "Pick a time"}
                 </h3>
                 <p className="text-white/50 text-sm">
-                  {step === "info" ? "Quick info for Upton" : "Upton's calendar is open"}
+                  {step === "info" ? "Let's connect" : "Upton's calendar is open"}
                 </p>
               </div>
             </div>
@@ -185,14 +185,6 @@ export function ContactCaptureModal({ isOpen, onClose, onSubmit, calendlyUrl = "
               </button>
             </div>
           )}
-        </div>
-
-        {/* Powered by badge */}
-        <div className="px-6 pb-4 flex justify-center">
-          <div className="flex items-center gap-1.5 text-white/20 text-xs">
-            <Sparkles className="w-3 h-3" />
-            <span>Powered by Job</span>
-          </div>
         </div>
       </div>
 

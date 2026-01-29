@@ -1,31 +1,42 @@
-// ElevenLabs signed URL endpoint for Conversational AI
+import { ElevenLabsClient } from "elevenlabs";
+
+export const dynamic = "force-dynamic";
+
+const ELEVENLABS_API_KEY = process.env.ELEVENLABS_API_KEY;
+const AGENT_ID = process.env.ELEVENLABS_AGENT_ID;
+
+if (!ELEVENLABS_API_KEY) {
+  throw new Error("ELEVENLABS_API_KEY environment variable is not set.");
+}
+
+if (!AGENT_ID) {
+  throw new Error("ELEVENLABS_AGENT_ID environment variable is not set.");
+}
+
+const elevenlabs = new ElevenLabsClient({
+  apiKey: ELEVENLABS_API_KEY,
+});
+
 export async function GET() {
-  const apiKey = process.env.ELEVENLABS_API_KEY
-  const agentId = "agent_2201kfpya1qnfxc91vb8r4n6kne6"
-  
-  console.log("[v0] signed-url: checking credentials...")
-  console.log("[v0] API Key present:", !!apiKey, "Agent ID:", agentId)
-  
-  if (!apiKey || !agentId) {
-    console.log("[v0] Missing credentials - apiKey:", !!apiKey, "agentId:", !!agentId)
-    return Response.json({ error: "Missing ELEVENLABS_API_KEY or ELEVENLABS_AGENT_ID" }, { status: 500 })
-  }
+  console.log("[/api/elevenlabs/signed-url] Received request");
 
-  // Get signed URL for secure client-side connection
-  const response = await fetch(
-    `https://api.elevenlabs.io/v1/convai/conversation/get-signed-url?agent_id=${agentId}`,
-    {
+  try {
+    console.log("Creating signed URL for agent:", AGENT_ID);
+    const response = await elevenlabs.agents.getSignedUrl(AGENT_ID);
+    console.log("Signed URL created successfully:", response);
+    return new Response(JSON.stringify(response), {
+      status: 200,
       headers: {
-        "xi-api-key": apiKey,
+        "Content-Type": "application/json",
       },
-    }
-  )
-
-  if (!response.ok) {
-    const error = await response.text()
-    return Response.json({ error }, { status: response.status })
+    });
+  } catch (error) {
+    console.error("Error creating signed URL:", error);
+    return new Response(JSON.stringify({ error: "Failed to create signed URL" }), {
+      status: 500,
+      headers: {
+        "Content-Type": "application/json",
+      },
+    });
   }
-
-  const data = await response.json()
-  return Response.json({ signedUrl: data.signed_url })
 }

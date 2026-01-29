@@ -1,0 +1,32 @@
+{
+  "http.proxySupport": "off",
+  "window.autoDetectColorScheme": true,
+  "workbench.preferredDarkColorTheme": "Google Dark",
+  "workbench.preferredLightColorTheme": "Google Light",
+
+  /* --- MOBILE CENTERING & LAYOUT --- */
+  "window.zoomLevel": -1, 
+  "editor.fontSize": 14,
+  "terminal.integrated.fontSize": 12,
+  "workbench.activityBar.location": "bottom", 
+  "workbench.sideBar.location": "left",
+  "editor.minimap.enabled": false,
+  "breadcrumbs.enabled": false,
+
+  /* --- GEMINI CHAT OPTIMIZATION --- */
+  "IDX.aI.showChatInEditorTab": false, 
+  "IDX.aI.geminiModel": "gemini-1.5-flash",
+  "IDX.aI.modelProvider": "builtin",
+  "IDX.agenticWorkspace": true,
+  "inlineChat.mode": "live",
+  "IDX.aI.enableCodeIndexing": true,
+
+  /* --- NAVIGATION & AUTH ACCESSIBILITY --- */
+  "window.commandCenter": true, 
+  "workbench.layoutControl.enabled": false,
+  "workbench.startupEditor": "none",
+  "git.autofetch": true,
+
+  /* --- SAFETY & KEYS --- */
+  "gemini-cli.debug.logging.enabled": false
+}

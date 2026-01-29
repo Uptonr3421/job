@@ -1,0 +1,52 @@
+{
+	"info": {
+		"_postman_id": "a1b2c3d4-e5f6-7890-1234-567890abcdef",
+		"name": "Project Aura - API Collection",
+		"description": "A comprehensive Postman collection for all services used in Project Aura, including ElevenLabs, Twilio, and Linear. See the environment file for how to set up your API keys securely using the run.sh script.",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "ElevenLabs",
+			"item": [
+				{
+					"name": "Update Agent",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							},
+							{
+								"key": "xi-api-key",
+								"value": "{{elevenlabs_api_key}}"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Aura - Alignment AI\",\n    \"description\": \"A friendly and helpful AI assistant...\",\n    \"voice_id\": \"21m00Tcm4TlvDq8ikWAM\",\n    \"model\": \"gpt-4o\"\n    // Add the rest of your agent payload here\n}"
+						},
+						"url": {
+							"raw": "https://api.elevenlabs.io/v1/convai/agents/{{elevenlabs_agent_id}}",
+							"protocol": "https",
+							"host": [
+								"api",
+								"elevenlabs",
+								"io"
+							],
+							"path": [
+								"v1",
+								"convai",
+								"agents",
+								"{{elevenlabs_agent_id}}"
+							]
+						},
+						"description": "Updates the Aura conversational agent on ElevenLabs. Requires `elevenlabs_api_key` and `elevenlabs_agent_id` in your Postman environment."
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
