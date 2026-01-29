@@ -4455,3 +4455,830 @@
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
 [debug] [2026-01-29T11:16:18.330Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
 [debug] [2026-01-29T11:16:18.334Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T11:22:21.526Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T11:22:21.529Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T11:22:21.536Z] No OAuth tokens found
+[debug] [2026-01-29T11:22:21.540Z] No OAuth tokens found
+[debug] [2026-01-29T11:22:21.541Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T11:22:21.544Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T11:22:21.555Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo [none]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T11:22:21.797Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T11:22:21.804Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T11:22:21.808Z] No OAuth tokens found
+[debug] [2026-01-29T11:22:21.814Z] No OAuth tokens found
+[debug] [2026-01-29T11:22:21.818Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T11:22:21.819Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T11:22:21.820Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo [none]
+[debug] [2026-01-29T11:22:22.053Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo 200
+[debug] [2026-01-29T11:22:22.057Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo {"name":"projects/bespokeethos-analytics-475007/billingInfo","projectId":"bespokeethos-analytics-475007","billingAccountName":"billingAccounts/01A27A-321D5B-A01592","billingEnabled":true}
+[debug] [2026-01-29T11:22:22.095Z] No OAuth tokens found
+[debug] [2026-01-29T11:22:22.099Z] No OAuth tokens found
+[debug] [2026-01-29T11:22:22.099Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T11:22:22.100Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T11:22:22.188Z] No OAuth tokens found
+[debug] [2026-01-29T11:22:22.189Z] No OAuth tokens found
+[debug] [2026-01-29T11:22:22.189Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T11:22:22.192Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T11:22:22.193Z] No OAuth tokens found
+[debug] [2026-01-29T11:22:22.194Z] No OAuth tokens found
+[debug] [2026-01-29T11:22:22.194Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T11:22:22.194Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T11:22:22.199Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com [none]
+[debug] [2026-01-29T11:22:22.199Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/bespokeethos-analytics-475007
+[debug] [2026-01-29T11:22:22.208Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com [none]
+[debug] [2026-01-29T11:22:22.208Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/bespokeethos-analytics-475007
+[debug] [2026-01-29T11:22:22.215Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com [none]
+[debug] [2026-01-29T11:22:22.216Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com x-goog-quota-user=projects/bespokeethos-analytics-475007
+[debug] [2026-01-29T11:22:22.361Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo 200
+[debug] [2026-01-29T11:22:22.361Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo {"name":"projects/bespokeethos-analytics-475007/billingInfo","projectId":"bespokeethos-analytics-475007","billingAccountName":"billingAccounts/01A27A-321D5B-A01592","billingEnabled":true}
+[debug] [2026-01-29T11:22:22.367Z] No OAuth tokens found
+[debug] [2026-01-29T11:22:22.370Z] No OAuth tokens found
+[debug] [2026-01-29T11:22:22.372Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T11:22:22.373Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T11:22:22.407Z] No OAuth tokens found
+[debug] [2026-01-29T11:22:22.407Z] No OAuth tokens found
+[debug] [2026-01-29T11:22:22.409Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T11:22:22.410Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T11:22:22.410Z] No OAuth tokens found
+[debug] [2026-01-29T11:22:22.411Z] No OAuth tokens found
+[debug] [2026-01-29T11:22:22.411Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T11:22:22.411Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T11:22:22.414Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com [none]
+[debug] [2026-01-29T11:22:22.414Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/bespokeethos-analytics-475007
+[debug] [2026-01-29T11:22:22.423Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com [none]
+[debug] [2026-01-29T11:22:22.424Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/bespokeethos-analytics-475007
+[debug] [2026-01-29T11:22:22.434Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com [none]
+[debug] [2026-01-29T11:22:22.437Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com x-goog-quota-user=projects/bespokeethos-analytics-475007
+[debug] [2026-01-29T11:22:22.818Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com 403
+[debug] [2026-01-29T11:22:22.818Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com [omitted]
+[debug] [2026-01-29T11:22:22.981Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com 403
+[debug] [2026-01-29T11:22:22.986Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com [omitted]
+[debug] [2026-01-29T11:22:23.089Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com 200
+[debug] [2026-01-29T11:22:23.093Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2026-01-29T11:22:23.117Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com 200
+[debug] [2026-01-29T11:22:23.118Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2026-01-29T11:22:23.314Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com 200
+[debug] [2026-01-29T11:22:23.322Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2026-01-29T11:22:23.355Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com 200
+[debug] [2026-01-29T11:22:23.357Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com [omitted]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T11:22:23.414Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T11:22:23.415Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T11:22:23.420Z] No OAuth tokens found
+[debug] [2026-01-29T11:22:23.421Z] No OAuth tokens found
+[debug] [2026-01-29T11:22:23.421Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T11:22:23.422Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T11:22:23.422Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo [none]
+[debug] [2026-01-29T11:22:23.543Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo 200
+[debug] [2026-01-29T11:22:23.546Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo {"name":"projects/bespokeethos-analytics-475007/billingInfo","projectId":"bespokeethos-analytics-475007","billingAccountName":"billingAccounts/01A27A-321D5B-A01592","billingEnabled":true}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T11:22:23.586Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T11:22:23.586Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T11:22:32.903Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T11:22:32.905Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T11:22:32.909Z] No OAuth tokens found
+[debug] [2026-01-29T11:22:32.910Z] No OAuth tokens found
+[debug] [2026-01-29T11:22:32.910Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T11:22:32.911Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T11:22:32.913Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo [none]
+[debug] [2026-01-29T11:22:33.177Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo 200
+[debug] [2026-01-29T11:22:33.179Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo {"name":"projects/bespokeethos-analytics-475007/billingInfo","projectId":"bespokeethos-analytics-475007","billingAccountName":"billingAccounts/01A27A-321D5B-A01592","billingEnabled":true}
+[debug] [2026-01-29T11:22:33.203Z] No OAuth tokens found
+[debug] [2026-01-29T11:22:33.203Z] No OAuth tokens found
+[debug] [2026-01-29T11:22:33.204Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T11:22:33.204Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T11:22:33.238Z] No OAuth tokens found
+[debug] [2026-01-29T11:22:33.239Z] No OAuth tokens found
+[debug] [2026-01-29T11:22:33.239Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T11:22:33.239Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T11:22:33.240Z] No OAuth tokens found
+[debug] [2026-01-29T11:22:33.240Z] No OAuth tokens found
+[debug] [2026-01-29T11:22:33.240Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T11:22:33.241Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T11:22:33.241Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com [none]
+[debug] [2026-01-29T11:22:33.241Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/bespokeethos-analytics-475007
+[debug] [2026-01-29T11:22:33.245Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com [none]
+[debug] [2026-01-29T11:22:33.246Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/bespokeethos-analytics-475007
+[debug] [2026-01-29T11:22:33.250Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com [none]
+[debug] [2026-01-29T11:22:33.250Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com x-goog-quota-user=projects/bespokeethos-analytics-475007
+[debug] [2026-01-29T11:22:33.545Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com 403
+[debug] [2026-01-29T11:22:33.554Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com [omitted]
+[debug] [2026-01-29T11:22:33.598Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com 200
+[debug] [2026-01-29T11:22:33.599Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2026-01-29T11:22:33.638Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com 200
+[debug] [2026-01-29T11:22:33.640Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com [omitted]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T11:22:33.659Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T11:22:33.659Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T11:22:33.659Z] No OAuth tokens found
+[debug] [2026-01-29T11:22:33.662Z] No OAuth tokens found
+[debug] [2026-01-29T11:22:33.662Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T11:22:33.662Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T11:22:33.663Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo [none]
+[debug] [2026-01-29T11:22:33.756Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo 200
+[debug] [2026-01-29T11:22:33.757Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo {"name":"projects/bespokeethos-analytics-475007/billingInfo","projectId":"bespokeethos-analytics-475007","billingAccountName":"billingAccounts/01A27A-321D5B-A01592","billingEnabled":true}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T11:22:33.771Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T11:22:33.772Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T11:22:33.835Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T11:22:33.836Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T11:22:33.837Z] No OAuth tokens found
+[debug] [2026-01-29T11:22:33.837Z] No OAuth tokens found
+[debug] [2026-01-29T11:22:33.837Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T11:22:33.843Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T11:22:33.844Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo [none]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T11:22:33.868Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T11:22:33.868Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T11:22:33.871Z] No OAuth tokens found
+[debug] [2026-01-29T11:22:33.871Z] No OAuth tokens found
+[debug] [2026-01-29T11:22:33.872Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T11:22:33.872Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T11:22:33.872Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo [none]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T11:22:33.859Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T11:22:33.859Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T11:22:33.861Z] No OAuth tokens found
+[debug] [2026-01-29T11:22:33.863Z] No OAuth tokens found
+[debug] [2026-01-29T11:22:33.863Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T11:22:33.864Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T11:22:33.864Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo [none]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T11:22:33.910Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T11:22:33.910Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T11:22:33.911Z] No OAuth tokens found
+[debug] [2026-01-29T11:22:33.911Z] No OAuth tokens found
+[debug] [2026-01-29T11:22:33.912Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T11:22:33.912Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T11:22:33.912Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo [none]
+[debug] [2026-01-29T11:22:34.101Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo 200
+[debug] [2026-01-29T11:22:34.119Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo 200
+[debug] [2026-01-29T11:22:34.107Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo {"name":"projects/bespokeethos-analytics-475007/billingInfo","projectId":"bespokeethos-analytics-475007","billingAccountName":"billingAccounts/01A27A-321D5B-A01592","billingEnabled":true}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T11:22:34.122Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T11:22:34.127Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T11:22:34.142Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo 200
+[debug] [2026-01-29T11:22:34.142Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo {"name":"projects/bespokeethos-analytics-475007/billingInfo","projectId":"bespokeethos-analytics-475007","billingAccountName":"billingAccounts/01A27A-321D5B-A01592","billingEnabled":true}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T11:22:34.160Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T11:22:34.160Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T11:22:34.126Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo {"name":"projects/bespokeethos-analytics-475007/billingInfo","projectId":"bespokeethos-analytics-475007","billingAccountName":"billingAccounts/01A27A-321D5B-A01592","billingEnabled":true}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T11:22:34.162Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T11:22:34.162Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T11:22:34.170Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo 200
+[debug] [2026-01-29T11:22:34.170Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo {"name":"projects/bespokeethos-analytics-475007/billingInfo","projectId":"bespokeethos-analytics-475007","billingAccountName":"billingAccounts/01A27A-321D5B-A01592","billingEnabled":true}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T11:22:34.197Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T11:22:34.197Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T11:30:20.034Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T11:30:20.037Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T11:30:20.041Z] No OAuth tokens found
+[debug] [2026-01-29T11:30:20.042Z] No OAuth tokens found
+[debug] [2026-01-29T11:30:20.044Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T11:30:20.045Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T11:30:20.047Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo [none]
+[debug] [2026-01-29T11:30:20.322Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo 200
+[debug] [2026-01-29T11:30:20.323Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo {"name":"projects/bespokeethos-analytics-475007/billingInfo","projectId":"bespokeethos-analytics-475007","billingAccountName":"billingAccounts/01A27A-321D5B-A01592","billingEnabled":true}
+[debug] [2026-01-29T11:30:20.342Z] No OAuth tokens found
+[debug] [2026-01-29T11:30:20.343Z] No OAuth tokens found
+[debug] [2026-01-29T11:30:20.343Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T11:30:20.344Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T11:30:20.366Z] No OAuth tokens found
+[debug] [2026-01-29T11:30:20.367Z] No OAuth tokens found
+[debug] [2026-01-29T11:30:20.367Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T11:30:20.367Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T11:30:20.370Z] No OAuth tokens found
+[debug] [2026-01-29T11:30:20.370Z] No OAuth tokens found
+[debug] [2026-01-29T11:30:20.370Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T11:30:20.371Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T11:30:20.371Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com [none]
+[debug] [2026-01-29T11:30:20.371Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/bespokeethos-analytics-475007
+[debug] [2026-01-29T11:30:20.376Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com [none]
+[debug] [2026-01-29T11:30:20.377Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/bespokeethos-analytics-475007
+[debug] [2026-01-29T11:30:20.380Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com [none]
+[debug] [2026-01-29T11:30:20.380Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com x-goog-quota-user=projects/bespokeethos-analytics-475007
+[debug] [2026-01-29T11:30:20.612Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com 403
+[debug] [2026-01-29T11:30:20.612Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com [omitted]
+[debug] [2026-01-29T11:30:20.752Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com 200
+[debug] [2026-01-29T11:30:20.758Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2026-01-29T11:30:20.770Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com 200
+[debug] [2026-01-29T11:30:20.770Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com [omitted]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T11:30:20.788Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T11:30:20.788Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T11:30:20.789Z] No OAuth tokens found
+[debug] [2026-01-29T11:30:20.789Z] No OAuth tokens found
+[debug] [2026-01-29T11:30:20.789Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T11:30:20.789Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T11:30:20.789Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo [none]
+[debug] [2026-01-29T11:30:20.921Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo 200
+[debug] [2026-01-29T11:30:20.921Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo {"name":"projects/bespokeethos-analytics-475007/billingInfo","projectId":"bespokeethos-analytics-475007","billingAccountName":"billingAccounts/01A27A-321D5B-A01592","billingEnabled":true}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T11:30:20.929Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T11:30:20.933Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T11:30:20.966Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T11:30:20.969Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T11:30:20.972Z] No OAuth tokens found
+[debug] [2026-01-29T11:30:20.972Z] No OAuth tokens found
+[debug] [2026-01-29T11:30:20.972Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T11:30:20.975Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T11:30:20.977Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo [none]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T11:30:20.992Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T11:30:20.992Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T11:30:20.993Z] No OAuth tokens found
+[debug] [2026-01-29T11:30:20.993Z] No OAuth tokens found
+[debug] [2026-01-29T11:30:20.993Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T11:30:20.994Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T11:30:20.994Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo [none]
+[debug] [2026-01-29T11:30:21.081Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo 200
+[debug] [2026-01-29T11:30:21.081Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo {"name":"projects/bespokeethos-analytics-475007/billingInfo","projectId":"bespokeethos-analytics-475007","billingAccountName":"billingAccounts/01A27A-321D5B-A01592","billingEnabled":true}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T11:30:21.089Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T11:30:21.089Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T11:30:21.110Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo 200
+[debug] [2026-01-29T11:30:21.110Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo {"name":"projects/bespokeethos-analytics-475007/billingInfo","projectId":"bespokeethos-analytics-475007","billingAccountName":"billingAccounts/01A27A-321D5B-A01592","billingEnabled":true}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T11:30:21.121Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T11:30:21.121Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T12:35:17.682Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:35:17.685Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:35:17.730Z] Running auto auth
+[debug] [2026-01-29T12:35:17.731Z] Running auto auth
+[debug] [2026-01-29T12:35:17.779Z] No OAuth tokens found
+[debug] [2026-01-29T12:35:17.787Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo [none]
+[debug] [2026-01-29T12:35:17.879Z] No OAuth tokens found
+[debug] [2026-01-29T12:35:17.885Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo [none]
+[debug] [2026-01-29T12:35:18.043Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo 200
+[debug] [2026-01-29T12:35:18.043Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo {"name":"projects/bespokeethos-analytics-475007/billingInfo","projectId":"bespokeethos-analytics-475007","billingAccountName":"billingAccounts/01A27A-321D5B-A01592","billingEnabled":true}
+[debug] [2026-01-29T12:35:18.068Z] No OAuth tokens found
+[debug] [2026-01-29T12:35:18.124Z] No OAuth tokens found
+[debug] [2026-01-29T12:35:18.125Z] No OAuth tokens found
+[debug] [2026-01-29T12:35:18.126Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com [none]
+[debug] [2026-01-29T12:35:18.126Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/bespokeethos-analytics-475007
+[debug] [2026-01-29T12:35:18.136Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com [none]
+[debug] [2026-01-29T12:35:18.136Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/bespokeethos-analytics-475007
+[debug] [2026-01-29T12:35:18.140Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com [none]
+[debug] [2026-01-29T12:35:18.140Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com x-goog-quota-user=projects/bespokeethos-analytics-475007
+[debug] [2026-01-29T12:35:18.375Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo 200
+[debug] [2026-01-29T12:35:18.376Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo {"name":"projects/bespokeethos-analytics-475007/billingInfo","projectId":"bespokeethos-analytics-475007","billingAccountName":"billingAccounts/01A27A-321D5B-A01592","billingEnabled":true}
+[debug] [2026-01-29T12:35:18.380Z] No OAuth tokens found
+[debug] [2026-01-29T12:35:18.410Z] No OAuth tokens found
+[debug] [2026-01-29T12:35:18.411Z] No OAuth tokens found
+[debug] [2026-01-29T12:35:18.411Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com [none]
+[debug] [2026-01-29T12:35:18.412Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/bespokeethos-analytics-475007
+[debug] [2026-01-29T12:35:18.420Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com [none]
+[debug] [2026-01-29T12:35:18.421Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/bespokeethos-analytics-475007
+[debug] [2026-01-29T12:35:18.424Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com [none]
+[debug] [2026-01-29T12:35:18.425Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com x-goog-quota-user=projects/bespokeethos-analytics-475007
+[debug] [2026-01-29T12:35:18.596Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com 403
+[debug] [2026-01-29T12:35:18.596Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com [omitted]
+[debug] [2026-01-29T12:35:18.630Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com 200
+[debug] [2026-01-29T12:35:18.630Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2026-01-29T12:35:18.638Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com 200
+[debug] [2026-01-29T12:35:18.638Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com [omitted]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T12:35:18.659Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:35:18.659Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:35:18.662Z] No OAuth tokens found
+[debug] [2026-01-29T12:35:18.663Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo [none]
+[debug] [2026-01-29T12:35:18.711Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com 403
+[debug] [2026-01-29T12:35:18.711Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com [omitted]
+[debug] [2026-01-29T12:35:18.741Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo 200
+[debug] [2026-01-29T12:35:18.742Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo {"name":"projects/bespokeethos-analytics-475007/billingInfo","projectId":"bespokeethos-analytics-475007","billingAccountName":"billingAccounts/01A27A-321D5B-A01592","billingEnabled":true}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T12:35:18.754Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:35:18.754Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:35:18.829Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com 200
+[debug] [2026-01-29T12:35:18.832Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2026-01-29T12:35:18.847Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com 200
+[debug] [2026-01-29T12:35:18.847Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com [omitted]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T12:35:37.591Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:35:37.593Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:35:37.595Z] No OAuth tokens found
+[debug] [2026-01-29T12:35:37.596Z] No OAuth tokens found
+[debug] [2026-01-29T12:35:37.596Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:35:37.597Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:35:37.599Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo [none]
+[debug] [2026-01-29T12:35:37.948Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo 200
+[debug] [2026-01-29T12:35:37.949Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo {"name":"projects/bespokeethos-analytics-475007/billingInfo","projectId":"bespokeethos-analytics-475007","billingAccountName":"billingAccounts/01A27A-321D5B-A01592","billingEnabled":true}
+[debug] [2026-01-29T12:35:37.989Z] No OAuth tokens found
+[debug] [2026-01-29T12:35:37.992Z] No OAuth tokens found
+[debug] [2026-01-29T12:35:37.992Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:35:37.993Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:35:38.102Z] No OAuth tokens found
+[debug] [2026-01-29T12:35:38.103Z] No OAuth tokens found
+[debug] [2026-01-29T12:35:38.103Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:35:38.103Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:35:38.105Z] No OAuth tokens found
+[debug] [2026-01-29T12:35:38.106Z] No OAuth tokens found
+[debug] [2026-01-29T12:35:38.106Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:35:38.106Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:35:38.108Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com [none]
+[debug] [2026-01-29T12:35:38.109Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/bespokeethos-analytics-475007
+[debug] [2026-01-29T12:35:38.117Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com [none]
+[debug] [2026-01-29T12:35:38.118Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/bespokeethos-analytics-475007
+[debug] [2026-01-29T12:35:38.125Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com [none]
+[debug] [2026-01-29T12:35:38.125Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com x-goog-quota-user=projects/bespokeethos-analytics-475007
+[debug] [2026-01-29T12:35:38.490Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com 403
+[debug] [2026-01-29T12:35:38.491Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com [omitted]
+[debug] [2026-01-29T12:35:38.770Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com 200
+[debug] [2026-01-29T12:35:38.770Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2026-01-29T12:35:38.779Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com 200
+[debug] [2026-01-29T12:35:38.780Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com [omitted]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T12:35:38.806Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:35:38.806Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:35:38.806Z] No OAuth tokens found
+[debug] [2026-01-29T12:35:38.811Z] No OAuth tokens found
+[debug] [2026-01-29T12:35:38.811Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:35:38.811Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:35:38.811Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo [none]
+[debug] [2026-01-29T12:35:39.215Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo 200
+[debug] [2026-01-29T12:35:39.221Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo {"name":"projects/bespokeethos-analytics-475007/billingInfo","projectId":"bespokeethos-analytics-475007","billingAccountName":"billingAccounts/01A27A-321D5B-A01592","billingEnabled":true}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T12:35:39.247Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:35:39.253Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T12:35:39.363Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:35:39.363Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:35:39.364Z] No OAuth tokens found
+[debug] [2026-01-29T12:35:39.364Z] No OAuth tokens found
+[debug] [2026-01-29T12:35:39.364Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:35:39.364Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:35:39.364Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo [none]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T12:35:39.377Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:35:39.377Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:35:39.378Z] No OAuth tokens found
+[debug] [2026-01-29T12:35:39.378Z] No OAuth tokens found
+[debug] [2026-01-29T12:35:39.379Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:35:39.379Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:35:39.379Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo [none]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T12:35:39.360Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:35:39.365Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:35:39.365Z] No OAuth tokens found
+[debug] [2026-01-29T12:35:39.366Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo [none]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T12:35:39.410Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:35:39.410Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:35:39.410Z] No OAuth tokens found
+[debug] [2026-01-29T12:35:39.415Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo [none]
+[debug] [2026-01-29T12:35:39.539Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo 200
+[debug] [2026-01-29T12:35:39.542Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo {"name":"projects/bespokeethos-analytics-475007/billingInfo","projectId":"bespokeethos-analytics-475007","billingAccountName":"billingAccounts/01A27A-321D5B-A01592","billingEnabled":true}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T12:35:39.547Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:35:39.553Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:35:39.575Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo 200
+[debug] [2026-01-29T12:35:39.565Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo 200
+[debug] [2026-01-29T12:35:39.565Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo {"name":"projects/bespokeethos-analytics-475007/billingInfo","projectId":"bespokeethos-analytics-475007","billingAccountName":"billingAccounts/01A27A-321D5B-A01592","billingEnabled":true}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T12:35:39.579Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:35:39.583Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:35:39.578Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo {"name":"projects/bespokeethos-analytics-475007/billingInfo","projectId":"bespokeethos-analytics-475007","billingAccountName":"billingAccounts/01A27A-321D5B-A01592","billingEnabled":true}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T12:35:39.603Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:35:39.604Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:35:39.630Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo 200
+[debug] [2026-01-29T12:35:39.630Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo {"name":"projects/bespokeethos-analytics-475007/billingInfo","projectId":"bespokeethos-analytics-475007","billingAccountName":"billingAccounts/01A27A-321D5B-A01592","billingEnabled":true}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T12:35:39.647Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:35:39.647Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T12:37:16.917Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:37:16.925Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:37:16.932Z] No OAuth tokens found
+[debug] [2026-01-29T12:37:16.935Z] No OAuth tokens found
+[debug] [2026-01-29T12:37:16.937Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:37:16.939Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:37:16.940Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:37:16.942Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:37:16.945Z] No OAuth tokens found
+[debug] [2026-01-29T12:37:16.946Z] No OAuth tokens found
+[debug] [2026-01-29T12:37:16.946Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:37:16.948Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:37:16.959Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo [none]
+[debug] [2026-01-29T12:37:17.175Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo [none]
+[debug] [2026-01-29T12:37:17.372Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo 200
+[debug] [2026-01-29T12:37:17.373Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo {"name":"projects/bespokeethos-analytics-475007/billingInfo","projectId":"bespokeethos-analytics-475007","billingAccountName":"billingAccounts/01A27A-321D5B-A01592","billingEnabled":true}
+[debug] [2026-01-29T12:37:17.406Z] No OAuth tokens found
+[debug] [2026-01-29T12:37:17.408Z] No OAuth tokens found
+[debug] [2026-01-29T12:37:17.409Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:37:17.409Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:37:17.502Z] No OAuth tokens found
+[debug] [2026-01-29T12:37:17.503Z] No OAuth tokens found
+[debug] [2026-01-29T12:37:17.503Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:37:17.504Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:37:17.505Z] No OAuth tokens found
+[debug] [2026-01-29T12:37:17.507Z] No OAuth tokens found
+[debug] [2026-01-29T12:37:17.508Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:37:17.508Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:37:17.510Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com [none]
+[debug] [2026-01-29T12:37:17.510Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/bespokeethos-analytics-475007
+[debug] [2026-01-29T12:37:17.520Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com [none]
+[debug] [2026-01-29T12:37:17.520Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/bespokeethos-analytics-475007
+[debug] [2026-01-29T12:37:17.527Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com [none]
+[debug] [2026-01-29T12:37:17.527Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com x-goog-quota-user=projects/bespokeethos-analytics-475007
+[debug] [2026-01-29T12:37:17.757Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo 200
+[debug] [2026-01-29T12:37:17.757Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo {"name":"projects/bespokeethos-analytics-475007/billingInfo","projectId":"bespokeethos-analytics-475007","billingAccountName":"billingAccounts/01A27A-321D5B-A01592","billingEnabled":true}
+[debug] [2026-01-29T12:37:17.764Z] No OAuth tokens found
+[debug] [2026-01-29T12:37:17.765Z] No OAuth tokens found
+[debug] [2026-01-29T12:37:17.765Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:37:17.765Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:37:17.789Z] No OAuth tokens found
+[debug] [2026-01-29T12:37:17.792Z] No OAuth tokens found
+[debug] [2026-01-29T12:37:17.792Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:37:17.792Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:37:17.793Z] No OAuth tokens found
+[debug] [2026-01-29T12:37:17.793Z] No OAuth tokens found
+[debug] [2026-01-29T12:37:17.793Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:37:17.793Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:37:17.794Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com [none]
+[debug] [2026-01-29T12:37:17.794Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/bespokeethos-analytics-475007
+[debug] [2026-01-29T12:37:17.801Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com [none]
+[debug] [2026-01-29T12:37:17.804Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/bespokeethos-analytics-475007
+[debug] [2026-01-29T12:37:17.810Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com [none]
+[debug] [2026-01-29T12:37:17.811Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com x-goog-quota-user=projects/bespokeethos-analytics-475007
+[debug] [2026-01-29T12:37:17.966Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com 403
+[debug] [2026-01-29T12:37:17.966Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com [omitted]
+[debug] [2026-01-29T12:37:18.010Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com 200
+[debug] [2026-01-29T12:37:18.011Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2026-01-29T12:37:18.039Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com 200
+[debug] [2026-01-29T12:37:18.039Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com [omitted]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T12:37:18.057Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:37:18.057Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:37:18.060Z] No OAuth tokens found
+[debug] [2026-01-29T12:37:18.060Z] No OAuth tokens found
+[debug] [2026-01-29T12:37:18.060Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:37:18.065Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:37:18.065Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo [none]
+[debug] [2026-01-29T12:37:18.122Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com 403
+[debug] [2026-01-29T12:37:18.125Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com [omitted]
+[debug] [2026-01-29T12:37:18.208Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com 200
+[debug] [2026-01-29T12:37:18.209Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2026-01-29T12:37:18.458Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo 200
+[debug] [2026-01-29T12:37:18.459Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo {"name":"projects/bespokeethos-analytics-475007/billingInfo","projectId":"bespokeethos-analytics-475007","billingAccountName":"billingAccounts/01A27A-321D5B-A01592","billingEnabled":true}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T12:37:18.477Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:37:18.477Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:37:18.509Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com 200
+[debug] [2026-01-29T12:37:18.513Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com [omitted]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T12:37:33.149Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:37:33.159Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:37:33.163Z] No OAuth tokens found
+[debug] [2026-01-29T12:37:33.165Z] No OAuth tokens found
+[debug] [2026-01-29T12:37:33.167Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:37:33.168Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:37:33.170Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo [none]
+[debug] [2026-01-29T12:37:33.420Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo 200
+[debug] [2026-01-29T12:37:33.421Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo {"name":"projects/bespokeethos-analytics-475007/billingInfo","projectId":"bespokeethos-analytics-475007","billingAccountName":"billingAccounts/01A27A-321D5B-A01592","billingEnabled":true}
+[debug] [2026-01-29T12:37:33.462Z] No OAuth tokens found
+[debug] [2026-01-29T12:37:33.463Z] No OAuth tokens found
+[debug] [2026-01-29T12:37:33.463Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:37:33.465Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:37:33.497Z] No OAuth tokens found
+[debug] [2026-01-29T12:37:33.497Z] No OAuth tokens found
+[debug] [2026-01-29T12:37:33.497Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:37:33.498Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:37:33.498Z] No OAuth tokens found
+[debug] [2026-01-29T12:37:33.499Z] No OAuth tokens found
+[debug] [2026-01-29T12:37:33.499Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:37:33.499Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:37:33.502Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com [none]
+[debug] [2026-01-29T12:37:33.502Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/bespokeethos-analytics-475007
+[debug] [2026-01-29T12:37:33.511Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com [none]
+[debug] [2026-01-29T12:37:33.511Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/bespokeethos-analytics-475007
+[debug] [2026-01-29T12:37:33.519Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com [none]
+[debug] [2026-01-29T12:37:33.519Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com x-goog-quota-user=projects/bespokeethos-analytics-475007
+[debug] [2026-01-29T12:37:33.839Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com 403
+[debug] [2026-01-29T12:37:33.840Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com [omitted]
+[debug] [2026-01-29T12:37:33.983Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com 200
+[debug] [2026-01-29T12:37:33.984Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2026-01-29T12:37:34.017Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com 200
+[debug] [2026-01-29T12:37:34.017Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com [omitted]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T12:37:34.046Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:37:34.046Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:37:34.047Z] No OAuth tokens found
+[debug] [2026-01-29T12:37:34.047Z] No OAuth tokens found
+[debug] [2026-01-29T12:37:34.047Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:37:34.047Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:37:34.050Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo [none]
+[debug] [2026-01-29T12:37:34.212Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo 200
+[debug] [2026-01-29T12:37:34.213Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo {"name":"projects/bespokeethos-analytics-475007/billingInfo","projectId":"bespokeethos-analytics-475007","billingAccountName":"billingAccounts/01A27A-321D5B-A01592","billingEnabled":true}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T12:37:34.219Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:37:34.220Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T12:37:34.284Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:37:34.284Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:37:34.285Z] No OAuth tokens found
+[debug] [2026-01-29T12:37:34.295Z] No OAuth tokens found
+[debug] [2026-01-29T12:37:34.295Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:37:34.296Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:37:34.296Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo [none]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T12:37:34.321Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:37:34.321Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:37:34.323Z] No OAuth tokens found
+[debug] [2026-01-29T12:37:34.323Z] No OAuth tokens found
+[debug] [2026-01-29T12:37:34.323Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:37:34.323Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:37:34.326Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo [none]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T12:37:34.311Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:37:34.311Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:37:34.312Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:37:34.312Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:37:34.312Z] No OAuth tokens found
+[debug] [2026-01-29T12:37:34.312Z] No OAuth tokens found
+[debug] [2026-01-29T12:37:34.314Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:37:34.315Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:37:34.315Z] No OAuth tokens found
+[debug] [2026-01-29T12:37:34.315Z] No OAuth tokens found
+[debug] [2026-01-29T12:37:34.315Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:37:34.315Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:37:34.316Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo [none]
+[debug] [2026-01-29T12:37:34.324Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo [none]
+[debug] [2026-01-29T12:37:34.404Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo 200
+[debug] [2026-01-29T12:37:34.404Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo {"name":"projects/bespokeethos-analytics-475007/billingInfo","projectId":"bespokeethos-analytics-475007","billingAccountName":"billingAccounts/01A27A-321D5B-A01592","billingEnabled":true}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T12:37:34.406Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:37:34.419Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:37:34.519Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo 200
+[debug] [2026-01-29T12:37:34.519Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo {"name":"projects/bespokeethos-analytics-475007/billingInfo","projectId":"bespokeethos-analytics-475007","billingAccountName":"billingAccounts/01A27A-321D5B-A01592","billingEnabled":true}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T12:37:34.524Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:37:34.524Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:37:34.580Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo 200
+[debug] [2026-01-29T12:37:34.583Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo {"name":"projects/bespokeethos-analytics-475007/billingInfo","projectId":"bespokeethos-analytics-475007","billingAccountName":"billingAccounts/01A27A-321D5B-A01592","billingEnabled":true}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T12:37:34.593Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:37:34.595Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:37:34.597Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo 200
+[debug] [2026-01-29T12:37:34.597Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo {"name":"projects/bespokeethos-analytics-475007/billingInfo","projectId":"bespokeethos-analytics-475007","billingAccountName":"billingAccounts/01A27A-321D5B-A01592","billingEnabled":true}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T12:37:34.603Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:37:34.603Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T12:42:14.204Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:42:14.209Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:42:14.216Z] No OAuth tokens found
+[debug] [2026-01-29T12:42:14.219Z] No OAuth tokens found
+[debug] [2026-01-29T12:42:14.221Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:42:14.224Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:42:14.226Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:42:14.227Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:42:14.231Z] No OAuth tokens found
+[debug] [2026-01-29T12:42:14.231Z] No OAuth tokens found
+[debug] [2026-01-29T12:42:14.231Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:42:14.234Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:42:14.239Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo [none]
+[debug] [2026-01-29T12:42:14.428Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo [none]
+[debug] [2026-01-29T12:42:14.746Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo 200
+[debug] [2026-01-29T12:42:14.748Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo {"name":"projects/bespokeethos-analytics-475007/billingInfo","projectId":"bespokeethos-analytics-475007","billingAccountName":"billingAccounts/01A27A-321D5B-A01592","billingEnabled":true}
+[debug] [2026-01-29T12:42:14.810Z] No OAuth tokens found
+[debug] [2026-01-29T12:42:14.810Z] No OAuth tokens found
+[debug] [2026-01-29T12:42:14.816Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:42:14.816Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:42:14.911Z] No OAuth tokens found
+[debug] [2026-01-29T12:42:14.913Z] No OAuth tokens found
+[debug] [2026-01-29T12:42:14.913Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:42:14.913Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:42:14.915Z] No OAuth tokens found
+[debug] [2026-01-29T12:42:14.915Z] No OAuth tokens found
+[debug] [2026-01-29T12:42:14.915Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:42:14.916Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:42:14.916Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com [none]
+[debug] [2026-01-29T12:42:14.916Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/bespokeethos-analytics-475007
+[debug] [2026-01-29T12:42:14.927Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com [none]
+[debug] [2026-01-29T12:42:14.928Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/bespokeethos-analytics-475007
+[debug] [2026-01-29T12:42:14.934Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com [none]
+[debug] [2026-01-29T12:42:14.937Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com x-goog-quota-user=projects/bespokeethos-analytics-475007
+[debug] [2026-01-29T12:42:15.184Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo 200
+[debug] [2026-01-29T12:42:15.185Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo {"name":"projects/bespokeethos-analytics-475007/billingInfo","projectId":"bespokeethos-analytics-475007","billingAccountName":"billingAccounts/01A27A-321D5B-A01592","billingEnabled":true}
+[debug] [2026-01-29T12:42:15.192Z] No OAuth tokens found
+[debug] [2026-01-29T12:42:15.192Z] No OAuth tokens found
+[debug] [2026-01-29T12:42:15.195Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:42:15.195Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:42:15.221Z] No OAuth tokens found
+[debug] [2026-01-29T12:42:15.221Z] No OAuth tokens found
+[debug] [2026-01-29T12:42:15.224Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:42:15.224Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:42:15.225Z] No OAuth tokens found
+[debug] [2026-01-29T12:42:15.225Z] No OAuth tokens found
+[debug] [2026-01-29T12:42:15.225Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:42:15.225Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:42:15.228Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com [none]
+[debug] [2026-01-29T12:42:15.228Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/bespokeethos-analytics-475007
+[debug] [2026-01-29T12:42:15.236Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com [none]
+[debug] [2026-01-29T12:42:15.236Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/bespokeethos-analytics-475007
+[debug] [2026-01-29T12:42:15.245Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com [none]
+[debug] [2026-01-29T12:42:15.245Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com x-goog-quota-user=projects/bespokeethos-analytics-475007
+[debug] [2026-01-29T12:42:15.455Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com 200
+[debug] [2026-01-29T12:42:15.456Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2026-01-29T12:42:15.462Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com 403
+[debug] [2026-01-29T12:42:15.462Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com [omitted]
+[debug] [2026-01-29T12:42:15.490Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com 200
+[debug] [2026-01-29T12:42:15.491Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2026-01-29T12:42:15.608Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com 403
+[debug] [2026-01-29T12:42:15.608Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com [omitted]
+[debug] [2026-01-29T12:42:15.687Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com 200
+[debug] [2026-01-29T12:42:15.687Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2026-01-29T12:42:15.702Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com 200
+[debug] [2026-01-29T12:42:15.702Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com [omitted]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T12:42:15.727Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:42:15.727Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:42:15.727Z] No OAuth tokens found
+[debug] [2026-01-29T12:42:15.731Z] No OAuth tokens found
+[debug] [2026-01-29T12:42:15.731Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:42:15.731Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:42:15.737Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo [none]
+[debug] [2026-01-29T12:42:15.822Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo 200
+[debug] [2026-01-29T12:42:15.823Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo {"name":"projects/bespokeethos-analytics-475007/billingInfo","projectId":"bespokeethos-analytics-475007","billingAccountName":"billingAccounts/01A27A-321D5B-A01592","billingEnabled":true}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T12:42:15.834Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:42:15.835Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T12:42:31.315Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:42:31.318Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:42:31.323Z] No OAuth tokens found
+[debug] [2026-01-29T12:42:31.326Z] No OAuth tokens found
+[debug] [2026-01-29T12:42:31.326Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:42:31.327Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:42:31.341Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo [none]
+[debug] [2026-01-29T12:42:31.719Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo 200
+[debug] [2026-01-29T12:42:31.724Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo {"name":"projects/bespokeethos-analytics-475007/billingInfo","projectId":"bespokeethos-analytics-475007","billingAccountName":"billingAccounts/01A27A-321D5B-A01592","billingEnabled":true}
+[debug] [2026-01-29T12:42:31.764Z] No OAuth tokens found
+[debug] [2026-01-29T12:42:31.765Z] No OAuth tokens found
+[debug] [2026-01-29T12:42:31.766Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:42:31.766Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:42:31.886Z] No OAuth tokens found
+[debug] [2026-01-29T12:42:31.886Z] No OAuth tokens found
+[debug] [2026-01-29T12:42:31.887Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:42:31.887Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:42:31.892Z] No OAuth tokens found
+[debug] [2026-01-29T12:42:31.893Z] No OAuth tokens found
+[debug] [2026-01-29T12:42:31.893Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:42:31.893Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:42:31.895Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com [none]
+[debug] [2026-01-29T12:42:31.896Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/bespokeethos-analytics-475007
+[debug] [2026-01-29T12:42:31.905Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com [none]
+[debug] [2026-01-29T12:42:31.905Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/bespokeethos-analytics-475007
+[debug] [2026-01-29T12:42:31.914Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com [none]
+[debug] [2026-01-29T12:42:31.915Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com x-goog-quota-user=projects/bespokeethos-analytics-475007
+[debug] [2026-01-29T12:42:32.229Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com 403
+[debug] [2026-01-29T12:42:32.229Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseio.com [omitted]
+[debug] [2026-01-29T12:42:32.397Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com 200
+[debug] [2026-01-29T12:42:32.398Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2026-01-29T12:42:32.411Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com 200
+[debug] [2026-01-29T12:42:32.411Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/bespokeethos-analytics-475007/services/firebasedataconnect.googleapis.com [omitted]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T12:42:32.428Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:42:32.428Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:42:32.428Z] No OAuth tokens found
+[debug] [2026-01-29T12:42:32.437Z] No OAuth tokens found
+[debug] [2026-01-29T12:42:32.437Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:42:32.437Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:42:32.438Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo [none]
+[debug] [2026-01-29T12:42:32.556Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo 200
+[debug] [2026-01-29T12:42:32.557Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo {"name":"projects/bespokeethos-analytics-475007/billingInfo","projectId":"bespokeethos-analytics-475007","billingAccountName":"billingAccounts/01A27A-321D5B-A01592","billingEnabled":true}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T12:42:32.570Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:42:32.570Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T12:42:32.643Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:42:32.644Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:42:32.645Z] No OAuth tokens found
+[debug] [2026-01-29T12:42:32.645Z] No OAuth tokens found
+[debug] [2026-01-29T12:42:32.645Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:42:32.650Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:42:32.650Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo [none]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T12:42:32.677Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:42:32.677Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:42:32.677Z] No OAuth tokens found
+[debug] [2026-01-29T12:42:32.678Z] No OAuth tokens found
+[debug] [2026-01-29T12:42:32.678Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:42:32.678Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:42:32.678Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo [none]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T12:42:32.642Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:42:32.642Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:42:32.643Z] No OAuth tokens found
+[debug] [2026-01-29T12:42:32.643Z] No OAuth tokens found
+[debug] [2026-01-29T12:42:32.643Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:42:32.647Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:42:32.648Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo [none]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T12:42:32.682Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:42:32.682Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:42:32.686Z] No OAuth tokens found
+[debug] [2026-01-29T12:42:32.687Z] No OAuth tokens found
+[debug] [2026-01-29T12:42:32.687Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:42:32.687Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:42:32.688Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo [none]
+[debug] [2026-01-29T12:42:32.756Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo 200
+[debug] [2026-01-29T12:42:32.756Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo {"name":"projects/bespokeethos-analytics-475007/billingInfo","projectId":"bespokeethos-analytics-475007","billingAccountName":"billingAccounts/01A27A-321D5B-A01592","billingEnabled":true}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T12:42:32.769Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:42:32.770Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:42:32.814Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo 200
+[debug] [2026-01-29T12:42:32.814Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo {"name":"projects/bespokeethos-analytics-475007/billingInfo","projectId":"bespokeethos-analytics-475007","billingAccountName":"billingAccounts/01A27A-321D5B-A01592","billingEnabled":true}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T12:42:32.827Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:42:32.827Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:42:32.902Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo 200
+[debug] [2026-01-29T12:42:32.902Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo {"name":"projects/bespokeethos-analytics-475007/billingInfo","projectId":"bespokeethos-analytics-475007","billingAccountName":"billingAccounts/01A27A-321D5B-A01592","billingEnabled":true}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T12:42:32.923Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:42:32.923Z] > authorizing via signed-in user (contact@bespokeethos.com)
+[debug] [2026-01-29T12:42:32.933Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo 200
+[debug] [2026-01-29T12:42:32.933Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/bespokeethos-analytics-475007/billingInfo {"name":"projects/bespokeethos-analytics-475007/billingInfo","projectId":"bespokeethos-analytics-475007","billingAccountName":"billingAccounts/01A27A-321D5B-A01592","billingEnabled":true}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-29T12:42:32.947Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-29T12:42:32.947Z] > authorizing via signed-in user (contact@bespokeethos.com)

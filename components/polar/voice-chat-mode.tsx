@@ -1,3 +1,4 @@
+
 "use client"
 
 import React from "react"
@@ -7,6 +8,7 @@ import { Mic, MicOff, Mail } from "lucide-react"
 import { AuraAvatar, type AuraState, type AuraEmotion } from "@/components/aura/aura-avatar"
 import { AuraOrb, type AuraOrbHandle } from "@/components/aura/aura-orb"
 import { ContactCaptureModal } from "@/components/polar/contact-capture-modal"
+import { ProductPuzzle } from "@/components/polar/ProductPuzzle"
 
 interface CapturedContact {
   name: string
@@ -21,6 +23,7 @@ export function VoiceChatMode() {
   const [transcript, setTranscript] = useState("")
   const [isProcessing, setIsProcessing] = useState(false)
   const [showContactModal, setShowContactModal] = useState(false)
+  const [showProducts, setShowProducts] = useState(false)
   const orbRef = useRef<AuraOrbHandle>(null)
   const contactResolverRef = useRef<((result: string) => void) | null>(null)
   const startTimeRef = useRef<number | null>(null)
@@ -34,6 +37,14 @@ export function VoiceChatMode() {
           setShowContactModal(true)
         })
       },
+      showProducts: async () => {
+        setShowProducts(true)
+        return "Now showing the products."
+      },
+      hideProducts: async () => {
+        setShowProducts(false)
+        return "Hiding the products."
+      }
     },
     onConnect: () => {
       startTimeRef.current = Date.now()
@@ -189,25 +200,29 @@ export function VoiceChatMode() {
 
   return (
     <div className="relative z-10 flex-1 flex flex-col items-center justify-between w-full">
-      <div className="flex-1 flex flex-col items-center justify-center px-6">
-        <div className="relative w-64 h-64">
-          <div className="absolute inset-0 flex items-center justify-center">
-             <AuraOrb ref={orbRef} size={400} />
+      {showProducts ? (
+        <ProductPuzzle />
+      ) : (
+        <div className="flex-1 flex flex-col items-center justify-center px-6">
+          <div className="relative w-64 h-64">
+            <div className="absolute inset-0 flex items-center justify-center">
+               <AuraOrb ref={orbRef} size={400} />
+            </div>
+            <div className="absolute inset-0 flex items-center justify-center">
+               <AuraAvatar state={auraState} emotion={auraEmotion} size="lg" />
+            </div>
           </div>
-          <div className="absolute inset-0 flex items-center justify-center">
-             <AuraAvatar state={auraState} emotion={auraEmotion} size="lg" />
-          </div>
+          <p className="mt-6 text-white/40 text-xs">
+            {status === "connecting" && "Connecting to Aura..."}
+            {status === "connected" && isSpeaking && "Aura is speaking"}
+            {status === "connected" && isProcessing && !isSpeaking && "Aura is thinking..."}
+            {status === "connected" && !isSpeaking && !isProcessing && "Listening..."}
+          </p>
+          {transcript && (
+            <p className="mt-4 text-white/60 text-sm text-center max-w-xs">{transcript}</p>
+          )}
         </div>
-        <p className="mt-6 text-white/40 text-xs">
-          {status === "connecting" && "Connecting to Aura..."}
-          {status === "connected" && isSpeaking && "Aura is speaking"}
-          {status === "connected" && isProcessing && !isSpeaking && "Aura is thinking..."}
-          {status === "connected" && !isSpeaking && !isProcessing && "Listening..."}
-        </p>
-        {transcript && (
-          <p className="mt-4 text-white/60 text-sm text-center max-w-xs">{transcript}</p>
-        )}
-      </div>
+      )}
 
       <div className="pb-8 sm:pb-10 flex justify-center items-center gap-4">
         <button
